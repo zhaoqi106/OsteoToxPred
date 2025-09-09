@@ -1,0 +1,43 @@
+Flask==3.1.1
+Werkzeug==3.1.3  # Flask 核心依赖
+Click==8.1.7  # Flask CLI 依赖
+Blinker==1.9.0  # Flask signals 依赖 
+colorama==0.4.6 
+itsdangerous==2.2.0   
+Jinja2==3.1.3 
+markupsafe==2.1.5   
+msgspec==0.19.0  
+
+
+Flask-Session==0.8.0
+cachelib==0.13.0 
+packaging==24.1   
+
+filelock==3.13.1 
+fsspec==2024.2.0 
+mpmath==1.3.0  
+
+
+redis==6.4.0
+gunicorn==21.2.0
+joblib==1.4.2
+pillow==10.4.0
+
+PyYAML==6.0.1
+numpy==1.26.4
+pandas==2.0.3
+matplotlib==3.5.3
+
+# ML stack
+scikit-learn==1.0.2
+#scikit-learn==1.5.1
+xgboost==2.1.4
+
+# PyTorch + PyG - Install via build command, not here
+# torch==2.4.1
+# torch-scatter==2.1.2
+# torch-sparse==0.6.18
+# torch-geometric==2.6.1
+
+# Chemistry toolkit - Install via build command or precompiled
+rdkit==2024.3.5 
